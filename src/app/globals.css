@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --background: #040407;
+  --foreground: #f4f4f5;
+  --surface: #0a0a0f;
+  --surface-elevated: #101018;
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --accent-cyan: #22d3ee;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Deep dark atmospheric hero backdrop with subtle cyan glow */
+.hero-atmosphere {
+  background:
+    radial-gradient(ellipse 75% 50% at 75% 20%, rgba(34, 211, 238, 0.11), transparent 60%),
+    radial-gradient(ellipse 65% 55% at 20% 10%, rgba(56, 189, 248, 0.07), transparent 55%),
+    linear-gradient(180deg, #07080d 0%, #040407 100%);
+}
